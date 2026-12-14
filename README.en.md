@@ -10,6 +10,11 @@ Agent Skill for **conversation-driven** slide-style image generation: install in
 
 **By default** you do **not** need `TASK_ROOT`, `.env`, or extra Python tools. The agent follows `SKILL.md` to pick references, write short prompts, generate slides one by one in chat, and re-run single pages on request.
 
+**If GitHub is unavailable**, download the package with the Quark app, unzip it, and follow `使用说明.txt`:
+
+- Link: https://pan.quark.cn/s/7afdafa69c5f
+- Code: `fENp`
+
 ---
 
 ## Three steps

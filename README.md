@@ -10,6 +10,11 @@
 
 **默认不需要**配置 `TASK_ROOT`、`.env` 或额外 Python 工具；Agent 按 `SKILL.md` 在对话里完成选图、写提示词、逐页出图和改页。
 
+**不能使用 GitHub 时**，用夸克 APP 下载安装包（解压后看 `使用说明.txt`）：
+
+- 链接：https://pan.quark.cn/s/7afdafa69c5f
+- 提取码：`fENp`
+
 ---
 
 ## 三步使用

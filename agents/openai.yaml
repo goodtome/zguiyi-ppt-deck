@@ -1,0 +1,4 @@
+interface:
+  display_name: "zguiyi PPT Deck"
+  short_description: "参考图对话生成 16:9 幻灯片套图（Codex/Cursor 原生出图）"
+  default_prompt: "用 zguiyi-ppt-deck：附件是参考图，主题「填写你的主题」，10 页 16:9。先给页级计划表，我确认后逐页出图；风格学参考，公司和文案全部换新。"

@@ -1,0 +1,137 @@
+{
+  "deck": {
+    "id": "D683",
+    "folder": "D683_comparative-kpi-bar-diagram-presentationgo",
+    "brand": "Comparative Kpi Bar Diagram",
+    "title": "Comparative Kpi Bar Diagram Presentationgo Deck",
+    "language": "en",
+    "canvas": {
+      "width": 1600,
+      "height": 900
+    },
+    "palette": {
+      "bg": "#071019",
+      "panel": "#071019",
+      "panel_alpha": 182,
+      "title": "#F6FBFF",
+      "body": "#C9D8E8",
+      "muted": "#7B97B2",
+      "accent": "#39E5FF",
+      "accent_2": "#9ED6FF",
+      "card_bg": "#0E1A26",
+      "card_border": "#1F3D56"
+    },
+    "api": {
+      "base_url": "http://127.0.0.1:3014",
+      "model": "gpt-image-1",
+      "size": "1792x1024",
+      "quality": "high",
+      "style": "natural",
+      "response_format": "b64_json"
+    }
+  },
+  "references": {
+    "page_01": "../../screenshots/D683_comparative-kpi-bar-diagram-presentationgo/b6-018-presentationgo-chart-first-57-comparative-kpi-bar-diagram-presentationgo/01.png",
+    "page_02": "../../screenshots/D683_comparative-kpi-bar-diagram-presentationgo/b6-018-presentationgo-chart-first-57-comparative-kpi-bar-diagram-presentationgo/02.png",
+    "page_03": "../../screenshots/D683_comparative-kpi-bar-diagram-presentationgo/b6-018-presentationgo-chart-first-57-comparative-kpi-bar-diagram-presentationgo/03.png",
+    "page_04": "../../screenshots/D683_comparative-kpi-bar-diagram-presentationgo/b6-018-presentationgo-chart-first-57-comparative-kpi-bar-diagram-presentationgo/04.png",
+    "page_05": "../../screenshots/D683_comparative-kpi-bar-diagram-presentationgo/b6-018-presentationgo-chart-first-57-comparative-kpi-bar-diagram-presentationgo/05.png",
+    "page_06": "../../screenshots/D683_comparative-kpi-bar-diagram-presentationgo/b6-018-presentationgo-chart-first-57-comparative-kpi-bar-diagram-presentationgo/06.png",
+    "page_07": "../../screenshots/D683_comparative-kpi-bar-diagram-presentationgo/b6-018-presentationgo-chart-first-57-comparative-kpi-bar-diagram-presentationgo/07.png",
+    "page_08": "../../screenshots/D683_comparative-kpi-bar-diagram-presentationgo/b6-018-presentationgo-chart-first-57-comparative-kpi-bar-diagram-presentationgo/08.png",
+    "page_09": "../../screenshots/D683_comparative-kpi-bar-diagram-presentationgo/b6-018-presentationgo-chart-first-57-comparative-kpi-bar-diagram-presentationgo/09.png",
+    "page_10": "../../screenshots/D683_comparative-kpi-bar-diagram-presentationgo/b6-018-presentationgo-chart-first-57-comparative-kpi-bar-diagram-presentationgo/10.png"
+  },
+  "slides": [
+    {
+      "number": 1,
+      "slug": "cover",
+      "method": "edits",
+      "refs": [
+        "page_01"
+      ],
+      "prompt": "参考上传图片的设计、配色和风格，生成一张16:9的 Comparative Kpi Bar Diagram Presentationgo cover slide，主题统一，配图和文案自行生成，尽量和参考图片不同，整体高级简洁，不要水印，不要明显乱码。"
+    },
+    {
+      "number": 2,
+      "slug": "overview",
+      "method": "edits",
+      "refs": [
+        "page_02"
+      ],
+      "prompt": "参考上传图片的设计、配色和风格，生成一张16:9的 Comparative Kpi Bar Diagram Presentationgo overview slide，主题统一，配图和文案自行生成，尽量和参考图片不同，整体高级简洁，不要水印，不要明显乱码。"
+    },
+    {
+      "number": 3,
+      "slug": "problem",
+      "method": "edits",
+      "refs": [
+        "page_03"
+      ],
+      "prompt": "参考上传图片的设计、配色和风格，生成一张16:9的 Comparative Kpi Bar Diagram Presentationgo problem slide，主题统一，配图和文案自行生成，尽量和参考图片不同，整体高级简洁，不要水印，不要明显乱码。"
+    },
+    {
+      "number": 4,
+      "slug": "proposition",
+      "method": "edits",
+      "refs": [
+        "page_04"
+      ],
+      "prompt": "参考上传图片的设计、配色和风格，生成一张16:9的 Comparative Kpi Bar Diagram Presentationgo proposition slide，主题统一，配图和文案自行生成，尽量和参考图片不同，整体高级简洁，不要水印，不要明显乱码。"
+    },
+    {
+      "number": 5,
+      "slug": "capability",
+      "method": "edits",
+      "refs": [
+        "page_05"
+      ],
+      "prompt": "参考上传图片的设计、配色和风格，生成一张16:9的 Comparative Kpi Bar Diagram Presentationgo capability slide，主题统一，配图和文案自行生成，尽量和参考图片不同，整体高级简洁，不要水印，不要明显乱码。"
+    },
+    {
+      "number": 6,
+      "slug": "workflow",
+      "method": "edits",
+      "refs": [
+        "page_06"
+      ],
+      "prompt": "参考上传图片的设计、配色和风格，生成一张16:9的 Comparative Kpi Bar Diagram Presentationgo workflow slide，主题统一，配图和文案自行生成，尽量和参考图片不同，整体高级简洁，不要水印，不要明显乱码。"
+    },
+    {
+      "number": 7,
+      "slug": "data",
+      "method": "edits",
+      "refs": [
+        "page_07"
+      ],
+      "prompt": "参考上传图片的设计、配色和风格，生成一张16:9的 Comparative Kpi Bar Diagram Presentationgo data slide，主题统一，配图和文案自行生成，尽量和参考图片不同，整体高级简洁，不要水印，不要明显乱码。"
+    },
+    {
+      "number": 8,
+      "slug": "case-study",
+      "method": "edits",
+      "refs": [
+        "page_08"
+      ],
+      "prompt": "参考上传图片的设计、配色和风格，生成一张16:9的 Comparative Kpi Bar Diagram Presentationgo case study slide，主题统一，配图和文案自行生成，尽量和参考图片不同，整体高级简洁，不要水印，不要明显乱码。"
+    },
+    {
+      "number": 9,
+      "slug": "roadmap",
+      "method": "edits",
+      "refs": [
+        "page_09"
+      ],
+      "prompt": "参考上传图片的设计、配色和风格，生成一张16:9的 Comparative Kpi Bar Diagram Presentationgo roadmap slide，主题统一，配图和文案自行生成，尽量和参考图片不同，整体高级简洁，不要水印，不要明显乱码。"
+    },
+    {
+      "number": 10,
+      "slug": "closing",
+      "method": "edits",
+      "refs": [
+        "page_10"
+      ],
+      "prompt": "参考上传图片的设计、配色和风格，生成一张16:9的 Comparative Kpi Bar Diagram Presentationgo closing slide，主题统一，配图和文案自行生成，尽量和参考图片不同，整体高级简洁，不要水印，不要明显乱码。"
+    }
+  ]
+}

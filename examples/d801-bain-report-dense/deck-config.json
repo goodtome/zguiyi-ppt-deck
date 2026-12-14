@@ -1,0 +1,156 @@
+{
+  "deck": {
+    "id": "D801",
+    "folder": "D801_bain-report-b2b-growth-agenda-2026",
+    "brand": "Bain Report B2b Growth",
+    "title": "Bain Report B2b Growth Agenda 2026 Deck",
+    "language": "en",
+    "canvas": {
+      "width": 1600,
+      "height": 900
+    },
+    "palette": {
+      "bg": "#071019",
+      "panel": "#071019",
+      "panel_alpha": 182,
+      "title": "#F6FBFF",
+      "body": "#C9D8E8",
+      "muted": "#7B97B2",
+      "accent": "#39E5FF",
+      "accent_2": "#9ED6FF",
+      "card_bg": "#0E1A26",
+      "card_border": "#1F3D56"
+    },
+    "api": {
+      "base_url": "http://127.0.0.1:3014",
+      "model": "gpt-image-1",
+      "size": "1792x1024",
+      "quality": "high",
+      "style": "natural",
+      "response_format": "b64_json"
+    },
+    "qa_profile": "report_dense",
+    "classification": {
+      "publisher": "bain",
+      "publisher_group": "consulting",
+      "source_name": "Bain B2B Growth Agenda",
+      "source_slug": "b8-bain-b2b-growth-agenda-01-bain-report-b2b-growth-agenda-2026",
+      "asset_group": "b8-bain-b2b-growth-agenda",
+      "scene_family": "consulting_report",
+      "document_type": "consulting_report",
+      "content_family": "report",
+      "visual_family": "report_dense_light",
+      "density_tier": "standard",
+      "special_handling": [
+        "report_dense"
+      ],
+      "reuse_batch": "report_dense_batch_2",
+      "seed_deck_id": "D903",
+      "classified_at": "2026-04-25"
+    }
+  },
+  "references": {
+    "page_01": "../../screenshots/D801_bain-report-b2b-growth-agenda-2026/b8-bain-b2b-growth-agenda-01-bain-report-b2b-growth-agenda-2026/01.png",
+    "page_02": "../../screenshots/D801_bain-report-b2b-growth-agenda-2026/b8-bain-b2b-growth-agenda-01-bain-report-b2b-growth-agenda-2026/02.png",
+    "page_03": "../../screenshots/D801_bain-report-b2b-growth-agenda-2026/b8-bain-b2b-growth-agenda-01-bain-report-b2b-growth-agenda-2026/03.png",
+    "page_04": "../../screenshots/D801_bain-report-b2b-growth-agenda-2026/b8-bain-b2b-growth-agenda-01-bain-report-b2b-growth-agenda-2026/04.png",
+    "page_05": "../../screenshots/D801_bain-report-b2b-growth-agenda-2026/b8-bain-b2b-growth-agenda-01-bain-report-b2b-growth-agenda-2026/05.png",
+    "page_06": "../../screenshots/D801_bain-report-b2b-growth-agenda-2026/b8-bain-b2b-growth-agenda-01-bain-report-b2b-growth-agenda-2026/06.png",
+    "page_07": "../../screenshots/D801_bain-report-b2b-growth-agenda-2026/b8-bain-b2b-growth-agenda-01-bain-report-b2b-growth-agenda-2026/07.png",
+    "page_08": "../../screenshots/D801_bain-report-b2b-growth-agenda-2026/b8-bain-b2b-growth-agenda-01-bain-report-b2b-growth-agenda-2026/08.png",
+    "page_09": "../../screenshots/D801_bain-report-b2b-growth-agenda-2026/b8-bain-b2b-growth-agenda-01-bain-report-b2b-growth-agenda-2026/09.png",
+    "page_10": "../../screenshots/D801_bain-report-b2b-growth-agenda-2026/b8-bain-b2b-growth-agenda-01-bain-report-b2b-growth-agenda-2026/10.png"
+  },
+  "slides": [
+    {
+      "number": 1,
+      "slug": "cover",
+      "method": "edits",
+      "refs": [
+        "page_01"
+      ],
+      "prompt": "参考上传图片的设计、配色和风格，生成一张16:9的 Bain Report B2b Growth Agenda 2026 cover slide，主题统一，配图和文案自行生成，尽量和参考图片不同，整体高级简洁，不要水印，不要明显乱码。"
+    },
+    {
+      "number": 2,
+      "slug": "overview",
+      "method": "edits",
+      "refs": [
+        "page_02"
+      ],
+      "prompt": "参考上传图片的设计、配色和风格，生成一张16:9的 Bain Report B2b Growth Agenda 2026 overview slide，主题统一，配图和文案自行生成，尽量和参考图片不同，整体高级简洁，不要水印，不要明显乱码。"
+    },
+    {
+      "number": 3,
+      "slug": "problem",
+      "method": "edits",
+      "refs": [
+        "page_03"
+      ],
+      "prompt": "参考上传图片的设计、配色和风格，生成一张16:9的 Bain Report B2b Growth Agenda 2026 problem slide，主题统一，配图和文案自行生成，尽量和参考图片不同，整体高级简洁，不要水印，不要明显乱码。"
+    },
+    {
+      "number": 4,
+      "slug": "proposition",
+      "method": "edits",
+      "refs": [
+        "page_04"
+      ],
+      "prompt": "参考上传图片的设计、配色和风格，生成一张16:9的 Bain Report B2b Growth Agenda 2026 proposition slide，主题统一，配图和文案自行生成，尽量和参考图片不同，整体高级简洁，不要水印，不要明显乱码。"
+    },
+    {
+      "number": 5,
+      "slug": "capability",
+      "method": "edits",
+      "refs": [
+        "page_05"
+      ],
+      "prompt": "参考上传图片的设计、配色和风格，生成一张16:9的 Bain Report B2b Growth Agenda 2026 capability slide，主题统一，配图和文案自行生成，尽量和参考图片不同，整体高级简洁，不要水印，不要明显乱码。"
+    },
+    {
+      "number": 6,
+      "slug": "workflow",
+      "method": "edits",
+      "refs": [
+        "page_06"
+      ],
+      "prompt": "参考上传图片的设计、配色和风格，生成一张16:9的 Bain Report B2b Growth Agenda 2026 workflow slide，主题统一，配图和文案自行生成，尽量和参考图片不同，整体高级简洁，不要水印，不要明显乱码。"
+    },
+    {
+      "number": 7,
+      "slug": "data",
+      "method": "edits",
+      "refs": [
+        "page_07"
+      ],
+      "prompt": "参考上传图片的设计、配色和风格，生成一张16:9的 Bain Report B2b Growth Agenda 2026 data slide，主题统一，配图和文案自行生成，尽量和参考图片不同，整体高级简洁，不要水印，不要明显乱码。"
+    },
+    {
+      "number": 8,
+      "slug": "case-study",
+      "method": "edits",
+      "refs": [
+        "page_08"
+      ],
+      "prompt": "参考上传图片的设计、配色和风格，生成一张16:9的 Bain Report B2b Growth Agenda 2026 case study slide，主题统一，配图和文案自行生成，尽量和参考图片不同，整体高级简洁，不要水印，不要明显乱码。"
+    },
+    {
+      "number": 9,
+      "slug": "roadmap",
+      "method": "edits",
+      "refs": [
+        "page_09"
+      ],
+      "prompt": "参考上传图片的设计、配色和风格，生成一张16:9的 Bain Report B2b Growth Agenda 2026 roadmap slide，主题统一，配图和文案自行生成，尽量和参考图片不同，整体高级简洁，不要水印，不要明显乱码。"
+    },
+    {
+      "number": 10,
+      "slug": "closing",
+      "method": "edits",
+      "refs": [
+        "page_10"
+      ],
+      "prompt": "参考上传图片的设计、配色和风格，生成一张16:9的 Bain Report B2b Growth Agenda 2026 closing slide，主题统一，配图和文案自行生成，尽量和参考图片不同，整体高级简洁，不要水印，不要明显乱码。"
+    }
+  ]
+}

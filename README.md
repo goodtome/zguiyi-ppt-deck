@@ -25,7 +25,7 @@
 | **Claude Code** | 项目或用户 `.claude/skills/`（以你当前版本文档为准） |
 
 ```bash
-git clone https://github.com/<你的组织>/zguiyi-ppt-deck.git
+git clone https://github.com/goodtome/zguiyi-ppt-deck.git
 # 再复制或链接到上述 skills 目录
 ```
 

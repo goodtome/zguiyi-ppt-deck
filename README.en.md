@@ -25,7 +25,7 @@ Copy or symlink this repo into your runtime’s skills directory:
 | **Claude Code** | Project or user `.claude/skills/` (see your version’s docs) |
 
 ```bash
-git clone https://github.com/<your-org>/zguiyi-ppt-deck.git
+git clone https://github.com/goodtome/zguiyi-ppt-deck.git
 # Copy or link into one of the paths above
 ```
 
